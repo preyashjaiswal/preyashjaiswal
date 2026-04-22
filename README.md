@@ -102,7 +102,7 @@ Multi-container application setup using Docker Compose for local orchestration a
 
 - GitHub: https://github.com/preyashjaiswal
 - LinkedIn: add-your-linkedin-link-here
-- Email: add-your-email-here
+- Email: Preyash.vns.01@gmail.com
 
 ---
 
